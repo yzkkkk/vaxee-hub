@@ -1,6 +1,14 @@
 # VAXEE Hub
 
-纯原生 Windows x64 C++ 编写的 VAXEE 鼠标桌面控制中心与托盘工具（单文件 282 KB，零外部依赖，常驻内存约 0.1–3.8 MB）。
+纯原生 Windows x64 C++ 编写的 VAXEE 鼠标桌面控制中心与托盘工具（单文件 285 KB，零外部依赖，托盘常驻工作集内存约 0.2 MB）。
+
+## 下载使用
+
+前往 [Releases 页面](https://github.com/yzkkkk/vaxee-hub/releases/latest) 直接下载 `VAXEE.Hub.exe`，无需安装、无需解压，双击即可运行。
+
+- 支持 Windows 10 / 11 x64
+- 支持 VAXEE 有线直连及 1K / 4K / 8K 无线接收器
+- 支持托盘实时电量显示、回报率 / 竞技模式 / Motion Sync / DPI 调节、开机自启动与休眠瞬时唤醒
 
 ## 目录结构
 
