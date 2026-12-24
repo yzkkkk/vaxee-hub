@@ -1,0 +1,17 @@
+# Build artifacts
+*.res
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.new.exe
+build/
+out/
+
+# IDE / Editor
+.vs/
+.vscode/
+*.user
+*.suo
